@@ -1,0 +1,104 @@
+branched oligosaccharides with two alpha 2-6-sialyl residues
+multiantennary oligosaccharides with increasing number of alpha 2-6-sialyl residues
+nonasaccharide ta-9-2 (featuring a novel disaccharide side chain)
+methyl-n-acetyl-d-galactosaminide
+asialofetuin
+p-nitrophenyl-beta-lactoside
+galβ1,3galnac
+p-nitrophenyl α-galnac
+galnac-o-tripeptide
+galnac with o3 substitution (non-gal sugars)
+galnac with o6 substitution
+o-linked poly-n-acetyllactosamine
+sialylated, fucosylated o-linked poly-n-acetyllactosamine
+oligosaccharide ligands
+abo blood group antigen active tri- and disaccharides
+glcn oligosaccharides
+galacto-glycogen (gg)
+high mannose oligosaccharide chains
+manalpha1-3man
+manalpha1-6manalpha1-3man
+man9-oligosaccharide
+man9glcnac2asn
+core pentasaccharide of n-linked glycans
+high mannose-containing glycoproteins
+invertase (glycoprotein with mannose residues larger than man20glcnac)
+2-gsp-6
+fluorescently tagged lactose
+p-aminophenyl n-acetyl-beta-lactosaminide
+n-acetylisolactosamine
+(glcnac)3
+tri/tetraantennary complex glycans
+alpha 1-6 linked fucose
+bisecting (beta 1-4) n-acetylglucosamine residues
+poly(n-acetyllactosamine) units
+sialyl lewis x (slex) oligosaccharide
+lewis x (lex)
+blood group b tetrasaccharide
+β-galactoside
+chitooligosaccharides
+oligosaccharides
+6-sulfated sialyl lewis x
+o-linked slex
+so(3)(-)-->3galbeta1-->3galnac pyranoside
+type 1
+type 2
+core 1
+3'-sialylated core 1
+lactose substituted at c-2 or c-3 with alpha-fucose
+lactose substituted at c-2 or c-3 with alpha-galnac
+lactose substituted at c-2 or c-3 with alpha-neu5ac
+lactose substituted at c-2 or c-3 with sulfate
+lactose substituted at c-4 or c-6
+gal/galnacβ1-3gal/galnac-containing
+gal/galnacβ1-4glcnacβ1-6gal/galnac-containing
+galnacβ1-3gal
+galβ1-3galnac
+a-histo-blood group trisaccharide
+b-histo-blood group trisaccharide
+le(d) (h blood group antigen)
+host cell glycosides containing fucose
+mannan polysaccharide
+glc(1)man(9)glcnac(2)
+man(9)glcnac(2)
+fucose linked alpha1,6 to a pentasaccharide core
+sialic acid linked alpha2,6 to galactose
+t300 product
+sialyl lewis(x) (sle(x)) tetrasaccharide
+fucosylated biantennary n-acetyllactosamine-type glycans
+fucosylated oligosaccharides
+sialyl-le(x) (sle(x))
+6susle(x) (sulphate at position 6 of the n-acetylglucosamine)
+6'susle(x) (sulphate at position 6 of the galactose)
+linear and branched n-acetyl-d-glucosamine-terminated oligosaccharides
+4-hydroxyphenyl-derivatized radioiodinated oligosaccharides
+highly branch (penta-antennary) oligosaccharides
+blood group a antigen
+blood group b antigen
+blood group o antigen
+terminal mono- and trisaccharides of the a blood group antigen
+terminal mono- and trisaccharides of the b blood group antigen
+sialyl-lewis x (slex)
+alpha(1,2)-linked fucose
+triantennary complex type oligosaccharide containing nonreducing terminal galactose residues
+chitopentose (glcnac5)
+β-galactosides
+histo-blood group b tetrasaccharide
+c(6) benzyl c(4) tosylamide pseudodisaccharide
+sialyl n-acetyllactosamine-cmpul conjugate (sln-cmpul)
+sialyl lewis(x) (sle(x); alpha-neup5ac-(2-->3)-beta-galp-(1-->4)-[alpha-fucp-(1-->3)]glcpnac)
+ha hexasaccharides
+β-lactose
+l4 oligomers
+sialic acids (sias)
+hmw-ha capsule
+c2-o-slex
+n-acetyllactosamine terminated tetrasaccharide
+n,n-diacetyllactosamine terminated tetrasaccharide
+non-natural undecasaccharide 2
+heptasaccharide 16
+non-sulfated sialyl-lewis<sup>x</sup> (sle<sup>x</sup>)
+neu5ac alpha 2----3gal beta 1----3galnac
+glcnac(fucα1,3)β1,4glcnac
+glcuaβ‑1‑3n‑acetylgalactosamine (galnac) internal disaccharide unit
+6-sulfated sialyl lewis x (sulfo slex)
